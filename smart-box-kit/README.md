@@ -36,3 +36,11 @@ in its `config.json`, then pushing that folder with `tools/theme.sh`.
 ```bash
 tools/restore.sh
 ```
+
+## Your custom design (`my-theme/`)
+Dock-glass base plus the cinematic top shelf: when the selector is on an app, its artwork
+fills the top of the screen with a large name. Near-black background with the glow in the
+focused app's colour. Dock: Netflix, YouTube, HBO Max, Spotify.
+```bash
+TV_HOST=<BOX_IP> tools/theme.sh /path/to/smart-box-kit/my-theme
+```
